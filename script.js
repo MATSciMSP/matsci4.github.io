@@ -483,7 +483,6 @@
             "Faculty Coordinators",
             [
                 ["Prof. Raj Ganesh S Pala", "Head of the Department (MSP) and Dept. of Chemical Engineering","images/pala.jpg"],
-                ["Prof. Yogesh M. Joshi", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/yogesh.jpg"],
                 ["Prof. Siddhartha Panda", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/siddhartha.jpg"],
                 ["Prof. Sri Sivakumar", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/sivakumar.jpg"],
                 ["Prof. Kamal K. Kar", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/kamal.jpg"],
