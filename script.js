@@ -352,9 +352,9 @@
                 ["Prof. Siddhartha Panda", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/siddhartha.jpg"],
                 ["Prof. Sri Sivakumar", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/sivakumar.jpg"],
                 ["Prof. Kamal K. Kar", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/kamal.jpg"],
+                ["Prof. Rajeev Gupta", "Dept. of Material Science Programme and Dept. of Physics","images/rajeev.jpg"],
                 ["Prof. Pritam Chakraborty", "Dept of Material Science Programme and Dept. of Aerospace Engineering","images/pritam.jpg"],
                 ["Prof. Dr.-Ing. M. Jaleel Akhtar", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/jaleel.png"],
-                ["Prof. Rajeev Gupta", "Dept. of Material Science Programme and Dept. of Physics","images/rajeev.jpg"],
                 ["Dr. Amit K. Verma", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/amit.jpg"],
                 ["Dr. Manjesh K. Singh", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/manjesh.jpg"],
                 ["Dr. Rohit Medwal", "Dept. of Material Science Programme and Dept. of Physics","images/medwal.jpg"]
