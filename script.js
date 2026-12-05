@@ -538,7 +538,7 @@
                 ["Vishnu P V", "Overall Coordination, Design, Fooding, Printing", "images/vishnu.png"],
                 ["Vivek Kumar", "Accounts, Backup Team, Fooding, Logistics, MatSci Games", "images/vivek.png"],
                 ["Yerri Maheswar Reddy", "Fooding, Logistics", "images/yerri.png"],
-                ["Gokul Chawla", "Student Alumni Interaction", "images/gokul.png"]
+                ["Gokul Chawla", "Student Alumni Interaction", "images/gokul.png"],
                 ["Suraj Patel", "Fooding", "images/suraj.png"], 
                 ["Riddhideb Basu", "Backup Team", "images/riddhideb.png"], 
                 ["Punam Kumari", "Backup Team", "images/punam.png"], 
