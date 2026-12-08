@@ -383,7 +383,6 @@
                 ["Sagar Sen", "Backup Team", "images/sagar.png"],
                 ["Bapi Ghorui", "Overall Coordination", "images/bapi.png"],
                 ["Bhawana", "Accounts, Fooding", "images/bhawana.png"],
-                ["Domala Jeethendra", "Accounts", "images/domala.png"],
                 ["Faizan Khan", "Overall Coordination, Anchoring, Student-Alumni Interaction", "images/faizan.png"],
                 ["Gaddam Venkatasai Karthik", "Fooding, Logistics, MatSci Games, Printing", "images/gaddam.png"],
                 ["Gokul Chawla", "Student-Alumni Interaction", "images/gokul.png"],
