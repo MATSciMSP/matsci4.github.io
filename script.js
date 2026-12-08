@@ -343,6 +343,125 @@
             behavior: "smooth"
         });
     };
+    /* ===================== PICTURE ZOOM (LIGHTBOX) ===================== */
+    // Click the expand button on a card: the picture zooms up over a dark backdrop.
+    // Close it with the X, by clicking the dark area, or with the Esc key.
+    // Add data-img="images/yourfile.jpg" to a card in index.html to put a picture on it.
+    var zb = document.getElementById("lb");
+    if (!zb) {
+        // builds the zoom box itself if the HTML line is missing
+        zb = document.createElement("div");
+        zb.className = "lb";
+        zb.id = "lb";
+        zb.innerHTML = '<div class="lbc" id="lbc"><span id="lbl"></span>' +
+            '<button class="lbx" id="lbx" aria-label="Close picture">&#10005;</button></div>';
+        document.body.appendChild(zb);
+    }
+    if (getComputedStyle(zb).position !== "fixed") {
+        // adds the zoom styles itself if they are missing from style.css
+        var zs = document.createElement("style");
+        zs.textContent =
+            ".gc{background-size:cover;background-position:center}" +
+            ".gc i{cursor:pointer}" +
+            ".lb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.78);display:none;place-items:center}" +
+            ".lb.on{display:grid}" +
+            ".lbc{--ar:.8;position:relative;width:min(90vw,calc(86vh * var(--ar)));aspect-ratio:var(--ar);" +
+            "border-radius:22px;overflow:hidden;background-size:cover;background-position:center;background-color:#222;" +
+            "display:grid;place-items:center;color:#fff;font-size:var(--gal-label-size,28px);letter-spacing:.05em;text-transform:uppercase}" +
+            ".lbx{position:absolute;top:16px;right:16px;width:44px;height:44px;border:0;border-radius:50%;" +
+            "background:rgba(0,0,0,.6);color:#fff;font-size:20px;line-height:1;cursor:pointer}";
+        document.head.appendChild(zs);
+    }
+    var lbc = document.getElementById("lbc"),
+        lbl = document.getElementById("lbl"),
+        lastCard = null;
+    [].slice.call(document.querySelectorAll(".gc")).forEach(function (c) {
+        var s = c.getAttribute("data-img");
+        if (s) {
+            c.style.backgroundImage = 'url("' + s + '")';
+        }
+        var z = c.querySelector("i");
+        if (z) {
+            z.setAttribute("role", "button");
+            z.setAttribute("tabindex", "0");
+            z.setAttribute("aria-label", "Zoom picture");
+        }
+    });
+    function showLB(card, ar) {
+        var r = card.getBoundingClientRect(),
+            src = card.getAttribute("data-img"),
+            sp = card.querySelector("span");
+        lbc.style.backgroundImage = src ? 'url("' + src + '")' : getComputedStyle(card).backgroundImage;
+        lbl.textContent = src ? "" : (sp ? sp.textContent : "");
+        lbc.style.setProperty("--ar", ar);
+        lastCard = card;
+        zb.classList.add("on");
+        document.documentElement.style.overflow = "hidden";
+        gsap.set(lbc, { x: 0, y: 0, scale: 1 });
+        var f = lbc.getBoundingClientRect();
+        gsap.fromTo(zb, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.out" });
+        gsap.fromTo(lbc, {
+            x: r.left + r.width / 2 - f.left - f.width / 2,
+            y: r.top + r.height / 2 - f.top - f.height / 2,
+            scale: r.width / f.width
+        }, { x: 0, y: 0, scale: 1, duration: 0.6, ease: "power3.out" });
+    }
+    function openLB(card) {
+        var src = card.getAttribute("data-img");
+        if (!src) {
+            showLB(card, 0.8);
+            return;
+        }
+        var im = new Image();
+        im.onload = function () {
+            showLB(card, im.naturalWidth / im.naturalHeight);
+        };
+        im.onerror = function () {
+            showLB(card, 0.8);
+        };
+        im.src = src;
+    }
+    function closeLB() {
+        if (!zb.classList.contains("on")) {
+            return;
+        }
+        var r = lastCard.getBoundingClientRect(),
+            f = lbc.getBoundingClientRect();
+        gsap.to(lbc, {
+            x: r.left + r.width / 2 - f.left - f.width / 2,
+            y: r.top + r.height / 2 - f.top - f.height / 2,
+            scale: r.width / f.width,
+            duration: 0.45,
+            ease: "power3.inOut"
+        });
+        gsap.to(zb, {
+            opacity: 0,
+            duration: 0.45,
+            onComplete: function () {
+                zb.classList.remove("on");
+                document.documentElement.style.overflow = "";
+            }
+        });
+    }
+    document.addEventListener("click", function (e) {
+        var z = e.target.closest && e.target.closest(".gc i");
+        if (z) {
+            openLB(z.parentNode);
+            return;
+        }
+        if (e.target === zb || (e.target.closest && e.target.closest("#lbx"))) {
+            closeLB();
+        }
+    });
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+            closeLB();
+        }
+        if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".gc i")) {
+            e.preventDefault();
+            openLB(e.target.parentNode);
+        }
+    });
     /* ===================== PEOPLE: EDIT NAMES AND ROLES HERE ===================== */
     var PEOPLE = [
         [
@@ -352,9 +471,9 @@
                 ["Prof. Siddhartha Panda", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/siddhartha.jpg"],
                 ["Prof. Sri Sivakumar", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/sivakumar.jpg"],
                 ["Prof. Kamal K. Kar", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/kamal.jpg"],
-                ["Prof. Rajeev Gupta", "Dept. of Material Science Programme and Dept. of Physics","images/rajeev.jpg"],
                 ["Prof. Pritam Chakraborty", "Dept of Material Science Programme and Dept. of Aerospace Engineering","images/pritam.jpg"],
                 ["Prof. Dr.-Ing. M. Jaleel Akhtar", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/jaleel.png"],
+                ["Prof. Rajeev Gupta", "Dept. of Material Science Programme and Dept. of Physics","images/rajeev.jpg"],
                 ["Dr. Amit K. Verma", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/amit.jpg"],
                 ["Dr. Manjesh K. Singh", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/manjesh.jpg"],
                 ["Dr. Rohit Medwal", "Dept. of Material Science Programme and Dept. of Physics","images/medwal.jpg"]
@@ -380,7 +499,6 @@
                 ["Ashima", "Overall Coordination, Cultural, Design, Fooding", "images/ashima.png"],
                 ["Ashish Kaushal", "Design", "images/ashish.png"],
                 ["Ayush Mani Tripathi", "Backup Team, Fooding, Student-Alumni Interaction", "images/ayush.png"],
-                ["Sagar Sen", "Backup Team", "images/sagar.png"],
                 ["Bapi Ghorui", "Overall Coordination", "images/bapi.png"],
                 ["Bhawana", "Accounts, Fooding", "images/bhawana.png"],
                 ["Faizan Khan", "Overall Coordination, Anchoring, Student-Alumni Interaction", "images/faizan.png"],
@@ -392,6 +510,7 @@
                 ["Pavankalyan", "Overall Coordination", "images/pavankalyan.png"],
                 ["Rai Payra", "Backup Team", "images/rai.png"],
                 ["Rohan Gupta", "Backup Team", "images/rohan.png"],
+                ["Sagar Sen", "Backup Team", "images/sagar.png"],
                 ["Sanya Sandilya", "Overall Coordination, Anchoring, Cultural, Fooding", "images/sanya.png"],
                 ["Sarath Pathur", "Printing", "images/sarath.png"],
                 ["Abhishek Kumar Barik ", "Printing", "images/abhishek.png"],
