@@ -482,8 +482,8 @@
         [
             "Student Organisers",
             [
-                ["Monisha Srivastava", "Ovverall Coordinator","images/monisha.png"],
-                ["Mahesh Dash", "Overall Coordinator","images/mahesh.png"],
+                ["Monisha Srivastava", "Overall Coordinator, DPGC Student Nominee","images/monisha.png"],
+                ["Mahesh Dash", "Overall Coordinator, DPGC Student Nominee","images/mahesh.png"],
                 ["Sourav Sharma", "Design (POC), Presentations (Oral/Posters) (POC)","images/sourav.png"],
                 ["Roshan K. Pujahari", "Accounts (POC)","images/roshan.png"],
                 ["Anshuman Singh", "Fooding (POC)","images/anshuman.png"],
@@ -492,7 +492,7 @@
                 ["Abdul Gaffar", "Student-Alumini Interaction (POC)","images/gaffar.png"],
                 ["Unnati Parmar", "Cultural (POC)","images/unnati.png"],
                 ["Vaibhav Singh", "Sponsorship (POC)","images/vaibhav.png"],
-                ["Uroos Lubna", "Anchoring, Design, Presentation (Oral/Posters)","images/uroos.png"],
+                ["Uroos Lubna", "Anchoring (POC), Design, Presentation (Oral/Posters)","images/uroos.png"],
                 ["Anupama Prajapati", "Presentations (Oral/Posters)", "images/anupama.png"],
                 ["Jayant Kumar", "Overall Coordination, Printing", "images/jayant.png"],
                 ["Neha Yadav", " Design","images/neha.png"],
