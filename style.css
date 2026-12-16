@@ -1259,3 +1259,65 @@ html.pg #next {
         gap: 8px 16px;
     }
 }
+
+/* ===== STUDENT FILTER: arrows beside the "Student Organisers" heading ===== */
+.ghead{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:12px 28px;
+    margin-bottom:.6em
+}
+.ghead h3{
+    margin:0
+}
+.tfilter{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:5px;
+    border:1px solid #d5d9e6;
+    border-radius:999px;
+    background:#fff
+}
+.tfilter button{
+    width:36px;
+    height:36px;
+    border:0;
+    border-radius:50%;
+    background:#1a1a1a;
+    color:#fff;
+    font-size:18px;
+    line-height:1;
+    cursor:pointer;
+    transition:transform .2s,background .2s
+}
+.tfilter button:hover{
+    background:#000;
+    transform:scale(1.08)
+}
+.tf-label{
+    min-width:clamp(150px,18vw,250px);
+    padding:0 8px;
+    text-align:center;
+    font-size:var(--body-size);
+    font-weight:600;
+    line-height:1.15;
+    color:#1a1a1a
+}
+.spk.tfade{
+    animation:tfade .4s ease both
+}
+@keyframes tfade{
+    from{
+        opacity:0;
+        transform:translateY(10px)
+    }
+    to{
+        opacity:1;transform:none
+    }
+}
+.tf-empty{
+    grid-column:1/-1;
+    color:#777
+}
