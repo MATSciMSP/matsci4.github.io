@@ -484,33 +484,30 @@
             [
                 ["Monisha Srivastava", "Ovverall Coordinator","images/monisha.png"],
                 ["Mahesh Dash", "Overall Coordinator","images/mahesh.png"],
-                ["Sourav Sharma", "Design (POC)","images/sourav.png"],
+                ["Sourav Sharma", "Design (POC), Presentations (Oral/Posters) (POC)","images/sourav.png"],
                 ["Roshan K. Pujahari", "Accounts (POC)","images/roshan.png"],
                 ["Anshuman Singh", "Fooding (POC)","images/anshuman.png"],
-                ["Alok K. Yadav", "Printing (POC), Backup Team","images/alok.png"],
+                ["Alok K. Yadav", "Printing (POC), ","images/alok.png"],
                 ["Sovan Gorai", "Website Development (POC)","images/sovan.png"], 
                 ["Abdul Gaffar", "Student-Alumini Interaction (POC)","images/gaffar.png"],
-                ["Vaibhav Singh", "Sponsorship","images/vaibhav.png"],
+                ["Unnati Parmar", "Cultural (POC)","images/unnati.png"],
+                ["Vaibhav Singh", "Sponsorship (POC)","images/vaibhav.png"],
                 ["Uroos Lubna", "Anchoring, Design, Presentation (Oral/Posters)","images/uroos.png"],
                 ["Anupama Prajapati", "Presentations (Oral/Posters)", "images/anupama.png"],
                 ["Jayant Kumar", "Overall Coordination, Printing", "images/jayant.png"],
-                ["Neha Yadav", "Backup Team, Design","images/neha.png"],
-                ["Unnati Parmar", "Cultural (POC)","images/unnati.png"],
+                ["Neha Yadav", " Design","images/neha.png"],
                 ["Ashima", "Overall Coordination, Cultural, Design, Fooding", "images/ashima.png"],
                 ["Ashish Kaushal", "Design", "images/ashish.png"],
-                ["Ayush Mani Tripathi", "Backup Team, Fooding, Student-Alumni Interaction", "images/ayush.png"],
+                ["Ayush Mani Tripathi", " Fooding, Student-Alumni Interaction", "images/ayush.png"],
                 ["Bapi Ghorui", "Overall Coordination", "images/bapi.png"],
                 ["Bhawana", "Accounts, Fooding", "images/bhawana.png"],
                 ["Faizan Khan", "Overall Coordination, Anchoring, Student-Alumni Interaction", "images/faizan.png"],
-                ["Gaddam Venkatasai Karthik", "Fooding, Logistics, MatSci Games, Printing", "images/gaddam.png"],
+                ["Gaddam Venkatasai Karthik", "Fooding, Logistics, , Printing", "images/gaddam.png"],
                 ["Gokul Chawla", "Student-Alumni Interaction", "images/gokul.png"],
                 ["Kirti Anand", "Overall Coordination, Cultural, Design, Presentations (Oral/Posters)", "images/kirti.png"],
-                ["Krithik Raj", "Accounts, Industry Talk, Sponsorship Management", "images/krithik.png"],
+                ["Krithik Raj", "Accounts, Sponsorship Management", "images/krithik.png"],
                 ["Nivedh Pratheesh", "Accounts, Fooding, Printing", "images/nivedh.png"],
                 ["Pavankalyan", "Overall Coordination", "images/pavankalyan.png"],
-                ["Rai Payra", "Backup Team", "images/rai.png"],
-                ["Rohan Gupta", "Backup Team", "images/rohan.png"],
-                ["Sagar Sen", "Backup Team", "images/sagar.png"],
                 ["Sanya Sandilya", "Overall Coordination, Anchoring, Cultural, Fooding", "images/sanya.png"],
                 ["Sarath Pathur", "Printing", "images/sarath.png"],
                 ["Abhishek Kumar Barik ", "Printing", "images/abhishek.png"],
@@ -520,12 +517,8 @@
                 ["Suraj Patel", "Fooding", "images/suraj.png"],
                 ["Vaishnav Gopakumar Pillai", "Cultural", "images/vaishnav.png"],
                 ["Vishnu P V", "Overall Coordination, Design, Fooding, Printing", "images/vishnu.png"],
-                ["Vivek Kumar", "Accounts, Backup Team, Fooding, Logistics, MatSci Games", "images/vivek.png"],
+                ["Vivek Kumar", "Accounts,  Fooding, Logistics", "images/vivek.png"], 
                 ["Yerri Maheswar Reddy", "Fooding, Logistics", "images/yerri.png"],
-                ["Gokul Chawla", "Student Alumni Interaction", "images/gokul.png"],
-                ["Riddhideb Basu", "Backup Team", "images/riddhideb.png"],
-                ["Punam Kumari", "Backup Team", "images/punam.png"],
-                ["Ridima Verma", "Backup Team", "images/ridima.png"],
                 ["Nivedh Pratheesh ", "Accounts,Fooding", "images/nivedh.png"]
             ]
         ]
@@ -550,6 +543,69 @@
             '</div>' +
             '</div>';
     }).join("");
+    /* ===================== STUDENT FILTER (arrows beside the "Student Organisers" heading) ===================== */
+    // Each filter is [text shown on the button, pattern checked against the member's role text].
+    // The pattern also catches spelling variants (e.g. "Alumini", "Sponsorship", "Website Development").
+    var FILTERS = [
+        ["All", null],
+        ["Overall Coordination", /ov+erall coordinat/i],
+        ["Anchoring", /anchoring/i],
+        ["Accounts", /accounts/i],
+        ["Website Management", /website (management|development)/i],
+        ["Cultural", /cultural/i],
+        ["Design", /design/i],
+        ["Fooding", /fooding/i],
+        ["Logistics", /logistics/i],
+        ["Presentations (Oral/Posters)", /presentations? *\(oral/i],
+        ["Printing", /printing/i],
+        ["Sponsorship Management", /sponsorship/i],
+        ["Student-Alumni Interaction", /student[- ]alumi?ni interaction/i]
+    ];
+    (function () {
+        var grp = document.querySelectorAll("#team-grid .grp")[1];   // the Student Organisers group
+        if (!grp) {
+            return;
+        }
+        var h = grp.querySelector("h3"),
+            grid = grp.querySelector(".spk"),
+            members = PEOPLE[1][1],
+            k = 0;
+        var head = document.createElement("div");
+        head.className = "ghead";
+        h.parentNode.insertBefore(head, h);
+        head.appendChild(h);
+        head.insertAdjacentHTML("beforeend",
+            '<div class="tfilter" role="group" aria-label="Filter organisers by role">' +
+            '<button type="button" class="tf-prev" aria-label="Previous role">&#8592;</button>' +
+            '<span class="tf-label" aria-live="polite"></span>' +
+            '<button type="button" class="tf-next" aria-label="Next role">&#8594;</button></div>');
+        var label = head.querySelector(".tf-label");
+        function card(m) {
+            return '<div><div class="av">' +
+                (m[2] ? '<img src="' + m[2] + '" alt="' + m[0] + '" loading="lazy">' : '') +
+                '</div>' + m[0] + '<small>' + m[1] + '</small></div>';
+        }
+        function render() {
+            var f = FILTERS[k],
+                list = members.filter(function (m) {
+                    return !f[1] || f[1].test(m[1]);
+                });
+            label.textContent = f[0];
+            grid.innerHTML = list.length ? list.map(card).join("") : '<p class="tf-empty">No members listed for this role yet.</p>';
+            grid.classList.remove("tfade");
+            void grid.offsetWidth;
+            grid.classList.add("tfade");
+        }
+        head.querySelector(".tf-prev").onclick = function () {
+            k = (k - 1 + FILTERS.length) % FILTERS.length;
+            render();
+        };
+        head.querySelector(".tf-next").onclick = function () {
+            k = (k + 1) % FILTERS.length;
+            render();
+        };
+        render();
+    })();
     /* ===================== PAGE ROUTER ===================== */
     // Sections scroll normally.
     // Organising Team / Submissions open as separate pages.
