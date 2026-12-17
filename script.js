@@ -468,15 +468,15 @@
             "Faculty Coordinators",
             [
                 ["Prof. Raj Ganesh S Pala", "Head of the Department (MSP) and Dept. of Chemical Engineering","images/pala.jpg"],
-                ["Prof. Siddhartha Panda", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/siddhartha.jpg"],
-                ["Prof. Sri Sivakumar", "Dept. of Material Science Programme and Dept. of Chemical Engineering","images/sivakumar.jpg"],
-                ["Prof. Kamal K. Kar", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/kamal.jpg"],
-                ["Prof. Pritam Chakraborty", "Dept of Material Science Programme and Dept. of Aerospace Engineering","images/pritam.jpg"],
-                ["Prof. Dr.-Ing. M. Jaleel Akhtar", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/jaleel.png"],
-                ["Prof. Rajeev Gupta", "Dept. of Material Science Programme and Dept. of Physics","images/rajeev.jpg"],
-                ["Dr. Amit K. Verma", "Dept. of Material Science Programme and Dept. of Electrical Engineering","images/amit.jpg"],
-                ["Dr. Manjesh K. Singh", "Dept. of Material Science Programme and Dept. of Mechanical Engineering","images/manjesh.jpg"],
-                ["Dr. Rohit Medwal", "Dept. of Material Science Programme and Dept. of Physics","images/medwal.jpg"]
+                ["Prof. Siddhartha Panda", "Dept. of Materials Science Programme and Dept. of Chemical Engineering","images/siddhartha.jpg"],
+                ["Prof. Sri Sivakumar", "Dept. of Materials Science Programme and Dept. of Chemical Engineering","images/sivakumar.jpg"],
+                ["Prof. Kamal K. Kar", "Dept. of Materials Science Programme and Dept. of Mechanical Engineering","images/kamal.jpg"],
+                ["Prof. Pritam Chakraborty", "Dept of Materials Science Programme and Dept. of Aerospace Engineering","images/pritam.jpg"],
+                ["Prof. Dr.-Ing. M. Jaleel Akhtar", "Dept. of Materials Science Programme and Dept. of Electrical Engineering","images/jaleel.png"],
+                ["Prof. Rajeev Gupta", "Dept. of Materials Science Programme and Dept. of Physics","images/rajeev.jpg"],
+                ["Dr. Amit K. Verma", "Dept. of Materials Science Programme and Dept. of Electrical Engineering","images/amit.jpg"],
+                ["Dr. Manjesh K. Singh", "Dept. of Materials Science Programme and Dept. of Mechanical Engineering","images/manjesh.jpg"],
+                ["Dr. Rohit Medwal", "Dept. of Materials Science Programme and Dept. of Physics","images/medwal.jpg"]
             ]
         ],
         [
@@ -484,6 +484,7 @@
             [
                 ["Monisha Srivastava", "Overall Coordinator, DPGC PhD Student Nominee","images/monisha.png"],
                 ["Mahesh Dash", "Overall Coordinator, DPGC MTech Student Nominee","images/mahesh.png"],
+                ["Yogesh RG Singh", "Overall Coordination", "images/yogesh.png"],
                 ["Bapi Ghorui", "Overall Coordination", "images/bapi.png"],
                 ["Sourav Sharma", "Design (POC), Presentations (Oral/Posters) (POC)","images/sourav.png"],
                 ["Roshan K. Pujahari", "Accounts (POC)","images/roshan.png"],
@@ -507,7 +508,6 @@
                 ["Kirti Anand", "Cultural, Design, Presentations (Oral/Posters)", "images/kirti.png"],
                 ["Krithik Raj", "Accounts, Sponsorship Management", "images/krithik.png"],
                 ["Nivedh Pratheesh", "Accounts, Fooding, Printing", "images/nivedh.png"],
-                ["Pavankalyan", "Overall Coordination", "images/pavankalyan.png"],
                 ["Sanya Sandilya", "Anchoring, Cultural, Fooding", "images/sanya.png"],
                 ["Sarath Pathur", "Printing", "images/sarath.png"],
                 ["Abhishek Kumar Barik ", "Printing", "images/abhishek.png"],
