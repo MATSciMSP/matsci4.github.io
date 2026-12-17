@@ -494,13 +494,16 @@
                 ["Abdul Gaffar", "Student-Alumini Interaction (POC)","images/gaffar.png"],
                 ["Unnati Parmar", "Cultural (POC)","images/unnati.png"],
                 ["Vaibhav Singh", "Sponsorship (POC)","images/vaibhav.png"],
+                ["Neha Yadav", "Design, Presentation (Oral/Posters) (POC)","images/neha.png"],
                 ["Uroos Lubna", "Anchoring (POC), Design, Presentation (Oral/Posters)","images/uroos.png"],
                 ["Anupama Prajapati", "Presentations (Oral/Posters)", "images/anupama.png"],
                 ["Jayant Kumar", "Printing", "images/jayant.png"],
-                ["Neha Yadav", " Design","images/neha.png"],
+                ["Nayanika", "Anchoring", "images/nayanika.png"],
                 ["Ashima", "Cultural, Design, Fooding", "images/ashima.png"],
                 ["Ashish Kaushal", "Design", "images/ashish.png"],
                 ["Ayush Mani Tripathi", " Fooding, Student-Alumni Interaction", "images/ayush.png"],
+                ["Sarath Pathur", "Printing", "images/sarath.png"],
+                ["Saurav Kumar Sahoo", "Design, Fooding", "images/saurav.png"],
                 ["Bhawana", "Accounts, Fooding", "images/bhawana.png"],
                 ["Faizan Khan", "Anchoring, Student-Alumni Interaction", "images/faizan.png"],
                 ["Gaddam Venkatasai Karthik", "Fooding, Logistics, , Printing", "images/gaddam.png"],
@@ -509,17 +512,15 @@
                 ["Krithik Raj", "Accounts, Sponsorship Management", "images/krithik.png"],
                 ["Nivedh Pratheesh", "Accounts, Fooding, Printing", "images/nivedh.png"],
                 ["Sanya Sandilya", "Anchoring, Cultural, Fooding", "images/sanya.png"],
-                ["Sarath Pathur", "Printing", "images/sarath.png"],
                 ["Abhishek Kumar Barik ", "Printing", "images/abhishek.png"],
                 ["Mukesh Kumar Sharma", "Sponsorship ", "images/mukesh.png"],
-                ["Saurav Kumar Sahoo", "Design, Fooding", "images/saurav.png"],
                 ["Shiel Nathan", "Accounts, Design, Sponsorship Management", "images/shiel.png"],
                 ["Suraj Patel", "Fooding", "images/suraj.png"],
                 ["Vaishnav Gopakumar Pillai", "Cultural", "images/vaishnav.png"],
                 ["Vishnu P V", "Design, Fooding, Printing", "images/vishnu.png"],
                 ["Vivek Kumar", "Accounts,  Fooding, Logistics", "images/vivek.png"], 
                 ["Yerri Maheswar Reddy", "Fooding, Logistics", "images/yerri.png"],
-                ["Nivedh Pratheesh ", "Accounts,Fooding", "images/nivedh.png"]
+                ["Nivedh Pratheesh ", "Accounts, Fooding", "images/nivedh.png"]
             ]
         ]
     ];
