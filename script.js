@@ -498,7 +498,7 @@
                 ["Uroos Lubna", "Anchoring (POC), Design, Presentation (Oral/Posters)","images/uroos.png"],
                 ["Yerri Maheswar Reddy", "Fooding, Logistics (POC)", "images/yerri.png"],
                 ["Anupama Prajapati", "Presentations (Oral/Posters)", "images/anupama.png"],
-                ["Mrinmoy Jyoti Barman", "Sponsorship", "images/mrinmoy.png"],
+                ["Mrinmoy Jyoti Barman", "Sponsorship (POC)", "images/mrinmoy.png"],
                 ["Jayant Kumar", "Printing", "images/jayant.png"],
                 ["Nayanika", "Anchoring", "images/nayanika.png"],
                 ["Ashima", "Cultural, Design, Fooding", "images/ashima.png"],
