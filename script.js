@@ -551,6 +551,7 @@
     var FILTERS = [
         ["All", null],
         ["Overall Coordination", /ov+erall coordinat/i],
+        ["POCs", /poc/i],
         ["Anchoring", /anchoring/i],
         ["Accounts", /accounts/i],
         ["Website Management", /website (management|development)/i],
