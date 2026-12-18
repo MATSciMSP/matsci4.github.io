@@ -484,8 +484,8 @@
             [
                 ["Monisha Srivastava", "Overall Coordinator, DPGC PhD Student Nominee","images/monisha.png"],
                 ["Mahesh Dash", "Overall Coordinator, DPGC MTech Student Nominee","images/mahesh.png"],
-                ["Yogesh RG Singh", "Overall Coordination", "images/yogesh.png"],
                 ["Bapi Ghorui", "Overall Coordination", "images/bapi.png"],
+                ["Yogesh RG Singh", "Coordinatior", "images/yogesh.png"],
                 ["Sourav Sharma", "Design (POC), Presentations (Oral/Posters) (POC)","images/sourav.png"],
                 ["Roshan K. Pujahari", "Accounts (POC)","images/roshan.png"],
                 ["Sovan Gorai", "Website Development (POC)","images/sovan.png"],
