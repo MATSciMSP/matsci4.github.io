@@ -1339,3 +1339,14 @@ html.pg #next {
     background:#1a1a1a;
     color:#fff
 }
+.gnav button{
+    display:grid;
+    place-items:center;
+    padding:0
+}
+.gnav button img{
+    width:18px;
+    height:18px;
+    display:block;
+    pointer-events:none
+}
